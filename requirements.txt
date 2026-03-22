@@ -1,0 +1,10 @@
+ollama
+httpx
+beautifulsoup4
+semanticscholar
+sentence-transformers
+scikit-learn
+numpy
+rich
+pyyaml
+crawl4ai

@@ -1,0 +1,12 @@
+venv/
+__pycache__/
+*.pyc
+*.pyo
+data/professors.json
+data/matches.json
+data/checkpoint.json
+data/emails/
+reports/
+.env
+*.log
+.crawl4ai/

@@ -1,0 +1,36 @@
+ollama:
+  model: "qwen3:8b"
+  base_url: "http://localhost:11434"
+  temperature: 0.7
+
+# your personal interests - used for matching + email personalization
+interests:
+  - "graph neural networks"
+  - "agentic AI systems"
+  - "machine learning"
+  - "computer vision"
+  - "neurological data analysis"
+  - "large language models"
+  - "reinforcement learning"
+
+# target config - burrow will also auto-expand to major AI research unis
+target:
+  university: "Rutgers University"
+  departments:
+    - "Computer Science"
+    - "Electrical and Computer Engineering"
+    - "Biomedical Informatics"
+
+# set to true to also search the built-in list of top AI research universities
+search_all_ai_unis: true
+
+output:
+  professors_json: "data/professors.json"
+  matches_json: "data/matches.json"
+  reports_dir: "reports/"
+  emails_dir: "data/emails/"
+
+scraping:
+  max_concurrent: 5
+  timeout: 10
+  user_agent: "Mozilla/5.0 (compatible; burrow-agent/1.0)"
